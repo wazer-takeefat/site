@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>وزير التكييفات | أسيوط والمنيا</title>
+    <title>وزير التكييفات | أسيوط</title>
 
     <!-- استدعاء خط "القاهرة" -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,7 +116,7 @@
     <!-- شريط تنبيه الموقع الجغرافي -->
     <div
         class="bg-red-600 text-white text-center py-2 font-bold fixed top-0 w-full z-[60] shadow-md animate-pulse-slow">
-        <i class="fa-solid fa-location-dot ml-2"></i> نخدم محافظتي أسيوط والمنيا - والتوصيل لحد باب البيت
+        <i class="fa-solid fa-location-dot ml-2"></i> نخدم محافظة أسيوط بالكامل - والتوصيل لحد باب البيت
     </div>
 
     <!-- Navbar -->
@@ -166,7 +166,7 @@
             <div class="lg:w-1/2 text-center lg:text-right mt-10 lg:mt-0">
                 <div
                     class="inline-block bg-yellow-400 text-brand-900 font-bold px-4 py-1 rounded-full mb-4 text-sm shadow-lg">
-                    <i class="fa-solid fa-truck-fast ml-1"></i> متاحين في أسيوط والمنيا
+                    <i class="fa-solid fa-truck-fast ml-1"></i> متاحين في أسيوط
                 </div>
                 <h1 class="text-4xl lg:text-6xl font-black mb-6 leading-tight">
                     الحر محتاج <br /> <span class="text-yellow-400">وزير التكييفات</span>
@@ -175,7 +175,7 @@
                     صيانة، تركيب، وتنظيف جميع أنواع التكييفات.
                     <br>
                     <span class="font-bold text-white border-b-2 border-yellow-400 pb-1">بنجيلك لحد باب البيت في أي مكان
-                        في أسيوط أو المنيا.</span>
+                        في أسيوط.</span>
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                     <a id="heroWaBtn" href="https://wa.me/201014179945" target="_blank"
@@ -189,8 +189,7 @@
                 </div>
             </div>
             <div class="lg:w-1/2 flex justify-center">
-                <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop"
-                    alt="Air Conditioner Technician"
+                <img src="photo.jpeg" alt="Air Conditioner Technician"
                     class="rounded-3xl shadow-2xl border-4 border-white/20 w-full max-w-md object-cover h-80 lg:h-96">
             </div>
         </div>
@@ -232,7 +231,7 @@
                         <i class="fa-solid fa-truck-ramp-box text-2xl text-brand-600 group-hover:text-white"></i>
                     </div>
                     <h3 class="text-xl font-bold text-brand-900 mb-3">توصيل منزلي</h3>
-                    <p class="text-sm text-gray-600">خدمة التوصيل لحد باب البيت في جميع مراكز أسيوط والمنيا.</p>
+                    <p class="text-sm text-gray-600">خدمة التوصيل لحد باب البيت في جميع مراكز أسيوط.</p>
                 </div>
                 <!-- باقي الخدمات -->
                 <div
@@ -270,12 +269,13 @@
                 <div class="lg:w-1/2">
                     <h2 class="text-3xl lg:text-4xl font-black mb-6">ليه تختار "وزير التكييفات"؟</h2>
                     <p class="text-brand-100 text-lg mb-8">عشان احنا عارفين جو الصعيد، وبنوفرلك أسرع خدمة صيانة في أسيوط
-                        والمنيا بأسعار ممتازة.</p>
+                        بأسعار ممتازة.</p>
                 </div>
                 <div class="lg:w-1/2">
                     <div class="bg-white/10 p-6 rounded-3xl mt-6 backdrop-blur-sm border border-white/20">
                         <p class="text-center font-bold text-2xl mb-2">للاستفسار السريع</p>
                         <p id="displayPhone" class="text-center text-yellow-400 text-3xl font-black" dir="ltr"></p>
+                        <p class="text-center text-yellow-400 text-3xl font-black" dir="ltr">01146532566</p>
                     </div>
                 </div>
             </div>
@@ -288,7 +288,7 @@
             <div class="bg-gray-50 border border-gray-200 rounded-3xl shadow-xl overflow-hidden">
                 <div class="bg-brand-600 py-6 text-center">
                     <h2 class="text-2xl font-bold text-white">احجز زيارة الآن</h2>
-                    <p class="text-brand-100">حدد محافظتك وهنكلمك فوراً</p>
+                    <p class="text-brand-100">حدد مركزك وهنكلمك فوراً</p>
                 </div>
                 <div class="p-8">
                     <form id="contactForm" class="space-y-6">
@@ -308,11 +308,24 @@
                         </div>
 
                         <div>
-                            <label class="block text-gray-700 font-bold mb-2">المحافظة</label>
+                            <label class="block text-gray-700 font-bold mb-2">المركز / المدينة</label>
                             <select id="userLocation"
                                 class="w-full px-4 py-3 rounded-lg bg-white border border-gray-300 focus:outline-none focus:border-brand-500">
-                                <option value="أسيوط">أسيوط</option>
-                                <option value="المنيا">المنيا</option>
+                                <option value="" disabled selected>اختر المركز</option>
+                                <option value="مدينة أسيوط">مدينة أسيوط</option>
+                                <option value="حي شرق">حي شرق</option>
+                                <option value="حي غرب">حي غرب</option>
+                                <option value="أسيوط الجديدة">أسيوط الجديدة</option>
+                                <option value="ديروط">ديروط</option>
+                                <option value="القوصية">القوصية</option>
+                                <option value="أبنوب">أبنوب</option>
+                                <option value="منفلوط">منفلوط</option>
+                                <option value="أبوتيج">أبوتيج</option>
+                                <option value="الغنايم">الغنايم</option>
+                                <option value="ساحل سليم">ساحل سليم</option>
+                                <option value="البداري">البداري</option>
+                                <option value="صدفا">صدفا</option>
+                                <option value="الفتح">الفتح</option>
                             </select>
                         </div>
 
@@ -344,7 +357,7 @@
                 <i class="fa-solid fa-snowflake text-brand-500 text-2xl"></i>
                 <span class="font-black text-2xl">وزير التكييفات</span>
             </div>
-            <p class="text-gray-400 mb-4">خدمة متميزة في أسيوط والمنيا</p>
+            <p class="text-gray-400 mb-4">خدمة متميزة في أسيوط</p>
             <div class="text-gray-500 text-sm">
                 &copy; 2024 جميع الحقوق محفوظة.
             </div>
@@ -367,8 +380,6 @@
             'إل جي (LG)',
             'ميديا (Midea)',
             'هاير (Haier)',
-            'تورنيدو (Tornado)',
-            'يونيون إير (Unionaire)',
             'فريش (Fresh)'
         ];
 
@@ -459,7 +470,7 @@
             const message = `*حجز جديد من الموقع* %0a` +
                 `الاسم: ${name} %0a` +
                 `رقم الموبايل: ${phone} %0a` +
-                `المحافظة: ${loc} %0a` +
+                `المركز: ${loc} %0a` +
                 `الخدمة المطلوبة: ${serv}`;
 
             const url = `https://wa.me/${myWhatsappNumber}?text=${message}`;
@@ -467,6 +478,5 @@
         });
     </script>
 </body>
-
 
 </html>
